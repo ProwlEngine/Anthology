@@ -1,3 +1,6 @@
+> [!WARNING]
+> This Repository has been archived, Anthology has been merged into the main Prowl Repo to form a single Mono Repo. The NuGet packages are unaffected.
+
 # Anthology
 
 The collection of modular libraries that power the [Prowl game engine](https://github.com/ProwlEngine/Prowl).
